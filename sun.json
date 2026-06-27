@@ -1,0 +1,382 @@
+{
+  "id": "sun-brentbaum",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@_brentbaum Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_b7071fdcf91c",
+    "display_name": "_brentbaum",
+    "user_id": "@_brentbaum",
+    "description": "Community Archive-derived proof-of-search sun for @_brentbaum.",
+    "document_count": 10060,
+    "word_count": 182140,
+    "active_days": 1632,
+    "emissions": [
+      "Good",
+      "Love",
+      "Here",
+      "Time",
+      "Think",
+      "The_Wilderless"
+    ],
+    "generated_at": "2026-06-27T15:17:03.513226+00:00",
+    "color": "#f59e0b",
+    "mass": 12.113
+  },
+  "planets": [
+    {
+      "id": "planet_fad0c174a560",
+      "name": "Good",
+      "summary": "Archive cluster around good: 8318 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "really",
+        "thanks",
+        "want",
+        "don"
+      ],
+      "artifacts": [
+        {
+          "id": "art_9029b2af9685",
+          "title": "Good receipt from 2023-08-28",
+          "excerpt": "turns out all you have to do to feel great is supplement potassium and magnesium, meditate for 40 minutes a day, journal morning and night, quadruple water intake, solve several major stressors, start running again, add consistent wake-up times, completely overhaul diet https://t.co/ODhUjsZSxW https://t.co/2hNINJkbn7",
+          "source_document_id": "1696171437273350506",
+          "timestamp": "2023-08-28T14:42:38+00:00",
+          "url": "https://x.com/_brentbaum/status/1696171437273350506",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, thanks, want."
+        },
+        {
+          "id": "art_b122a5e9115c",
+          "title": "Good receipt from 2023-01-10",
+          "excerpt": "randomly upgraded to first class international. this shit is wild. \n\nit’s like a pocket universe adjacent to our own where every mild frustration and friction of flying was removed &amp; unlimited drinks were added in their place",
+          "source_document_id": "1612949500427128832",
+          "timestamp": "2023-01-10T23:08:22+00:00",
+          "url": "https://x.com/_brentbaum/status/1612949500427128832",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, thanks, want."
+        },
+        {
+          "id": "art_a27625b4c39e",
+          "title": "Good receipt from 2023-08-15",
+          "excerpt": "chronic low energy update: got a heart rate monitor, learned something.\n\nI'm sitting at 90bpm for most of the day, every day. If I reduce to ~60bpm (through cutting coffee, adding cbd, and regular conscious relaxation) my battery doesn't get drained &amp; I have more energy post 5pm",
+          "source_document_id": "1691428804810412032",
+          "timestamp": "2023-08-15T12:37:06+00:00",
+          "url": "https://x.com/_brentbaum/status/1691428804810412032",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, thanks, want."
+        },
+        {
+          "id": "art_491f38bc8b94",
+          "title": "Good receipt from 2023-11-25",
+          "excerpt": "not an expert but this bedframe feels unnecessarily complicated https://t.co/vK44WdJd9s",
+          "source_document_id": "1728401144882581851",
+          "timestamp": "2023-11-25T13:11:59+00:00",
+          "url": "https://x.com/_brentbaum/status/1728401144882581851",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, thanks, want."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_3f7c37894ea6",
+      "proof_score": 1,
+      "mass": 35.523,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_8e1ee96cbe28",
+      "name": "Love",
+      "summary": "Archive cluster around love: 434 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "love",
+        "metta",
+        "tasshinfogleman",
+        "self",
+        "way"
+      ],
+      "artifacts": [
+        {
+          "id": "art_92f56319dfae",
+          "title": "Love receipt from 2022-12-20",
+          "excerpt": "burbea, vajrayana, and metta are the best gateways to buddhist awakening for most.\n\n\"increase soulfulness,\" \"fully inhabit your life,\" and \"become love\" are infinitely better (more pleasurable) goals than \"escape suffering\"",
+          "source_document_id": "1605243961022496771",
+          "timestamp": "2022-12-20T16:49:18+00:00",
+          "url": "https://x.com/_brentbaum/status/1605243961022496771",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, metta, tasshinfogleman, self."
+        },
+        {
+          "id": "art_7d897fb008fa",
+          "title": "Love receipt from 2024-01-08",
+          "excerpt": "amused every time someone says “wait, so expressive arts therapy… actually works?” when i describe what my partner does and how quickly her clients are cycling through her practice w/ great results\n\nthis is a brag, i love watching her hone her craft.",
+          "source_document_id": "1744486479290601979",
+          "timestamp": "2024-01-08T22:29:22+00:00",
+          "url": "https://x.com/_brentbaum/status/1744486479290601979",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, metta, tasshinfogleman, self."
+        },
+        {
+          "id": "art_c560cabec9cc",
+          "title": "Love receipt from 2023-09-28",
+          "excerpt": "hi! you're receiving this because we're reaching out to everyone who works at all beings everywhere.\n\ni wanted to introduce myself &amp; wish you a life free of suffering, full of ease, and saturated with love. \n\nbest,\nbrent\n\ndon't want to hear from me? u͟n͟s͟u͟b͟s͟c͟r͟i͟b͟e͟",
+          "source_document_id": "1707320936544743658",
+          "timestamp": "2023-09-28T09:06:46+00:00",
+          "url": "https://x.com/_brentbaum/status/1707320936544743658",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, metta, tasshinfogleman, self."
+        },
+        {
+          "id": "art_35f8d513ab57",
+          "title": "Love receipt from 2024-03-14",
+          "excerpt": "god, i love my team. feedback from yesterday's meeting,\n\n\"hey brent, the first two pages of this grant application were great, but it looks like you stopped channeling the divine for page three and were writing from your own frame. mind taking another pass tomorrow?\"",
+          "source_document_id": "1768190430758265290",
+          "timestamp": "2024-03-14T08:20:24+00:00",
+          "url": "https://x.com/_brentbaum/status/1768190430758265290",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, metta, tasshinfogleman, self."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_e0e124323f79",
+      "proof_score": 0.958,
+      "mass": 27.86,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_ed889a4369ad",
+      "name": "Here",
+      "summary": "Archive cluster around here: 386 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "here",
+        "think",
+        "something",
+        "really",
+        "over"
+      ],
+      "artifacts": [
+        {
+          "id": "art_77424a170f22",
+          "title": "Here receipt from 2022-05-13",
+          "excerpt": "people who dropped anxiety or fear as a productivity driver: what did you replace it with? \n\nkilled the anxiety here, forgot to install a backup engine first",
+          "source_document_id": "1525206299172036608",
+          "timestamp": "2022-05-13T20:08:13+00:00",
+          "url": "https://x.com/_brentbaum/status/1525206299172036608",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, think, something, really."
+        },
+        {
+          "id": "art_c100086737e3",
+          "title": "Here receipt from 2023-04-08",
+          "excerpt": "to say I'm energized to be in founder mode again vastly underplays what's going on here.\n\nto be building on everything I learned (am learning) about inner work in my year long sabbatical is a privilege.\n\nI hope to build something great. https://t.co/e71qBO9CIA",
+          "source_document_id": "1644662381447118849",
+          "timestamp": "2023-04-08T11:24:02+00:00",
+          "url": "https://x.com/_brentbaum/status/1644662381447118849",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, think, something, really."
+        },
+        {
+          "id": "art_eba4dfbaa40c",
+          "title": "Here receipt from 2023-06-13",
+          "excerpt": "having gone to a few events like vibecamp, my advice (esp for high sensitivity folks) is: pace yourself &amp; have a plan to ground yourself\n\nit's true: there are many people here who could be lifelong friends or change your life. but you'll miss them if you're burned out/activated",
+          "source_document_id": "1668634576774901763",
+          "timestamp": "2023-06-13T15:00:59+00:00",
+          "url": "https://x.com/_brentbaum/status/1668634576774901763",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, think, something, really."
+        },
+        {
+          "id": "art_f6950de7118b",
+          "title": "Here receipt from 2023-09-07",
+          "excerpt": "reading gabor mate’s “scattered minds” then taking his compassionate inquiry for therapists course was an eye opener here. \n\nstrong recommend, but i would start with “the myth of normal”",
+          "source_document_id": "1699755552304251390",
+          "timestamp": "2023-09-07T12:04:38+00:00",
+          "url": "https://x.com/_brentbaum/status/1699755552304251390",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, think, something, really."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_9c9c8ff11660",
+      "proof_score": 0.946,
+      "mass": 27.679,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_2a55978f8352",
+      "name": "Time",
+      "summary": "Archive cluster around time: 348 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "time",
+        "first",
+        "over",
+        "next",
+        "know"
+      ],
+      "artifacts": [
+        {
+          "id": "art_fb49b261858e",
+          "title": "Time receipt from 2023-09-07",
+          "excerpt": "shifting from “when did my parents emotionally abuse me? never” to “when did my parents have strong stress reactions to what i did? oh all the time” and now i understand where a lot of this trauma happened\n\ntaking on responsibility for parents’ emotions is a heavy job for a kid",
+          "source_document_id": "1699754170385928280",
+          "timestamp": "2023-09-07T11:59:08+00:00",
+          "url": "https://x.com/_brentbaum/status/1699754170385928280",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, first, over, next."
+        },
+        {
+          "id": "art_b31073d0df0b",
+          "title": "Time receipt from 2023-01-23",
+          "excerpt": "do not download the app called “one sec” if you want to doom scroll and spend lots of time reading twitter. it’s the absolute worst thing you can do. \n\nit ruined my dopamine conditioning, now i focus for long periods of time and don’t compulsively check my phone :(",
+          "source_document_id": "1617493519769157634",
+          "timestamp": "2023-01-23T12:04:41+00:00",
+          "url": "https://x.com/_brentbaum/status/1617493519769157634",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, first, over, next."
+        },
+        {
+          "id": "art_2bd0f0701f8b",
+          "title": "Time receipt from 2023-05-10",
+          "excerpt": "without fail, every time i find my partner unbearable &amp; find the people around me dumb &amp; think my friends don't understand me &amp; &amp; &amp; &amp;...\n\n...my inner critic is flaring up and i'm unconsciously directing that energy externally. it's humbling in a great way when i catch it",
+          "source_document_id": "1656292925813440522",
+          "timestamp": "2023-05-10T13:39:40+00:00",
+          "url": "https://x.com/_brentbaum/status/1656292925813440522",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, first, over, next."
+        },
+        {
+          "id": "art_71c35457dc46",
+          "title": "Time receipt from 2022-04-09",
+          "excerpt": "it's time to double down. this corner of twitter is special\n\nI want to invest in projects and individuals in our community starting now\n\nfirst grant is in the works to @the_wilderless (more details to come)\n\njoin me! dm right now if interested in writing checks or getting funding",
+          "source_document_id": "1512861228430872577",
+          "timestamp": "2022-04-09T18:33:19+00:00",
+          "url": "https://x.com/_brentbaum/status/1512861228430872577",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, first, over, next."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_300f401b8a82",
+      "proof_score": 0.936,
+      "mass": 27.697,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_e856a512fdd3",
+      "name": "Think",
+      "summary": "Archive cluster around think: 271 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "don",
+        "work",
+        "way",
+        "feel"
+      ],
+      "artifacts": [
+        {
+          "id": "art_7506c23ad1f0",
+          "title": "Think receipt from 2024-02-04",
+          "excerpt": "shinzen on equanimity, precise and beautiful as always\n\n\"you can think of equanimity as the ability to quickly and deeply say YES! to each new sensory arising.\" https://t.co/Qz4uSF7iVe",
+          "source_document_id": "1754155947071603016",
+          "timestamp": "2024-02-04T14:52:23+00:00",
+          "url": "https://x.com/_brentbaum/status/1754155947071603016",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, work, way."
+        },
+        {
+          "id": "art_f4fe66bef99f",
+          "title": "Think receipt from 2024-06-14",
+          "excerpt": "oh no \n\ni was so excited to find coconuts at the store \n\nand i unwrapped it and \n\ni don’t think i can do this https://t.co/phN8fWybne",
+          "source_document_id": "1801558566785917268",
+          "timestamp": "2024-06-14T10:13:28+00:00",
+          "url": "https://x.com/_brentbaum/status/1801558566785917268",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, work, way."
+        },
+        {
+          "id": "art_341e65e2fc01",
+          "title": "Think receipt from 2022-05-02",
+          "excerpt": "28, wow. I think this might be The Year; don't know what that means yet but all the pieces feel like they're getting into place.\n\n27 started with a wife, dog, security, and direction. that changed fast\n\nback to the basics this year. I'm watching and ready. it's going to be great.",
+          "source_document_id": "1521247891679059969",
+          "timestamp": "2022-05-02T21:58:55+00:00",
+          "url": "https://x.com/_brentbaum/status/1521247891679059969",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, work, way."
+        },
+        {
+          "id": "art_998a0ab7ff41",
+          "title": "Think receipt from 2023-04-08",
+          "excerpt": "the answer isn't \"out there\". gpt-4 isn't going to solve your problems. but navigating your inner world is hard work. i think most of us could use some support.\n\nrefract's a space for deepening self-connection. it isn't your therapist but it is an always-available space holder https://t.co/Y5c8tX1kSL",
+          "source_document_id": "1644662390234181633",
+          "timestamp": "2023-04-08T11:24:04+00:00",
+          "url": "https://x.com/_brentbaum/status/1644662390234181633",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, work, way."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_77d9b437088f",
+      "proof_score": 0.911,
+      "mass": 26.825,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_8767dbc08f99",
+      "name": "The_Wilderless",
+      "summary": "Archive cluster around the_wilderless: 303 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "the_wilderless",
+        "tasshinfogleman",
+        "going",
+        "daltondemery",
+        "want"
+      ],
+      "artifacts": [
+        {
+          "id": "art_4f3902036bf3",
+          "title": "The_Wilderless receipt from 2023-05-10",
+          "excerpt": "like when i made the same joke on autopilot about how @the_wilderless had a hole in his sock three times in one day and i was actually just feeling insecure about my @medleyberlin co-residents all being interesting and cool\n\nthe hard on yourself -&gt; hard on others pipeline",
+          "source_document_id": "1656293755060903936",
+          "timestamp": "2023-05-10T13:42:58+00:00",
+          "url": "https://x.com/_brentbaum/status/1656293755060903936",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: the_wilderless, tasshinfogleman, going, daltondemery."
+        },
+        {
+          "id": "art_ecf10bc1bd6b",
+          "title": "The_Wilderless receipt from 2022-09-23",
+          "excerpt": "@the_wilderless basic loop:\n\n1. tune into body\n2. see where tension is\n3. focus on tension\n4. bring metta to tension\n\nthanks for your help friend :)",
+          "source_document_id": "1573399709204578315",
+          "timestamp": "2022-09-23T19:51:37+00:00",
+          "url": "https://x.com/_brentbaum/status/1573399709204578315",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: the_wilderless, tasshinfogleman, going, daltondemery."
+        },
+        {
+          "id": "art_1b3bbbc05678",
+          "title": "The_Wilderless receipt from 2022-11-28",
+          "excerpt": "@the_wilderless humanity originally left africa because they had captured all 151 original animals and went to japan for gen 2",
+          "source_document_id": "1597299802425155584",
+          "timestamp": "2022-11-28T18:42:03+00:00",
+          "url": "https://x.com/_brentbaum/status/1597299802425155584",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: the_wilderless, tasshinfogleman, going, daltondemery."
+        },
+        {
+          "id": "art_ab10fce5cfac",
+          "title": "The_Wilderless receipt from 2023-04-27",
+          "excerpt": "@the_wilderless @tasshinfogleman How did Brent Baumgartner go from being a missionary in a middling evangelical cult to a divorced guy poasting in thailand talking to ai's for the benefit of all beings. the arc is insane (he seems happy though)",
+          "source_document_id": "1651516028902600704",
+          "timestamp": "2023-04-27T09:17:59+00:00",
+          "url": "https://x.com/_brentbaum/status/1651516028902600704",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: the_wilderless, tasshinfogleman, going, daltondemery."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_b1cf3a9addbf",
+      "proof_score": 0.922,
+      "mass": 25.24,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
